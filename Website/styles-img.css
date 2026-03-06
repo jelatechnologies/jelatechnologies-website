@@ -1,0 +1,165 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  color: #e4e2dd;          /* main text color */
+  background-color: #000;  /* black background for entire site */
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  align-items: center;
+  background: #000;  /* black background */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  padding: 0.5rem 2rem;
+}
+
+/* Logo stays on left */
+.logo {
+  margin-left: 10rem;   /* moves logo a bit away from the left edge */
+  margin-right: 5rem;  /* optional: spacing between logo and nav */
+}
+
+.logo-img {
+  height: 130px;
+  width: auto;
+  display: block;
+}
+
+/* Nav centered */
+nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e4e2dd;   /* main text color */
+  font-weight: 600;
+  font-size: 1.2rem;  /* increase font size */
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #66B2FF;   /* light blue on hover */
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background: url('../img/hero.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-content {
+  color: #e4e2dd;  /* match text color */
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+}
+
+/* Features Section */
+.features {
+  padding: 4rem 0;
+  background-color: #000;   /* dark background */
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background-color: #111;   /* dark card background */
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card img {
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3,
+.feature-card p {
+  color: #e4e2dd;  /* text inside cards */
+}
+
+.feature-card a {
+  color: #66B2FF;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.feature-card a:hover {
+  color: #99CCFF;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+  color: #e4e2dd;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+/* ---------- Responsive Styles ---------- */
+@media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: column;     /* stack logo + nav */
+    align-items: flex-start;    /* keep logo left */
+  }
+
+  .logo {
+    position: static;
+    transform: none;
+    margin-bottom: 1rem;
+  }
+
+  .nav-links {
+    justify-content: center;    /* center menu below logo */
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}

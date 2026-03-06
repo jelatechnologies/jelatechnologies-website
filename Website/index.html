@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Company Name</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+  <a href="#" class="logo">
+    <img src="img/my-logo.png" alt="Company Logo" class="logo-img">
+  </a>
+  <div class="container">
+    <nav>
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main>
+<div class="hero">
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="C:\Users\jlinero\Documents\Jela Docs\Jela Technologies\Website\video\hero-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero-content">
+    <h2>Audiovisual Modern Solutions</h2>
+    <p>Technology that adapts to your growth.</p>
+  </div>
+</div>
+
+<script>
+  // Force play if autoplay is blocked
+  const heroVideo = document.querySelector('.hero-video');
+  heroVideo.play().catch(() => {
+    console.log("Autoplay blocked. Video is muted and should start on interaction.");
+  });
+</script>
+
+    <section class="features">
+      <div class="container">
+        <div class="feature-grid">
+          <div class="feature-card">
+            <img src="img/feature1.png" alt="Icon 1">
+            <h3>Custom User Control Interfaces</h3>
+            <p>Tailored designs built for performance, usability, and scalability.</p>
+          </div>
+          <div class="feature-card">
+            <img src="img/feature2.png" alt="Icon 2">
+            <h3>Systems Programming</h3>
+            <p>Responsive, hands-on programming whenever you need us.</p>
+          </div>
+          <div class="feature-card">
+            <img src="img/feature3.png" alt="Icon 3">
+            <h3>Smart Integration</h3>
+            <p>Seamless connection across your devices and environments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 JelaTechonologies LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
